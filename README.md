@@ -24,7 +24,7 @@ Install the Python dependency:
 pip install requests
 Run the application
 Clone the repository:
-git clone [https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git](https://github.com/mardydy58-dev)
+git clone (https://github.com/mardydy58-dev)
 cd YOUR_REPOSITORY
 Run the application:
 python main.py
